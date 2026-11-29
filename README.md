@@ -152,6 +152,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 
 ## 🔹 Arbitrage tools
 
+- [predmarket-exec-py](https://github.com/Tomsabay/predmarket-exec-py) — Open-source (MIT) zero-dependency Python execution kernel for Polymarket CLOB + Kalshi v2 (`orderbook_fp`): unified YES/NO L2 orderbook normalization, fee-aware VWAP cross-venue arb math, deterministic idempotent OMS state machine, and pre-trade circuit breakers. Live radar: [FundingArb & Polymarket Radar](https://stylefuse.top/arb/).
 - [ArbBets](https://getarbitragebets.com/?utm_source=polymark.et) — AI-driven platform identifying arbitrage and positive expected value (EV) opportunities across Polymarket, Kalshi, and sportsbooks.
 - [Eventarb](https://www.eventarb.com/?utm_source=polymark.et) — A free tool for calculating and alerting cross-platform arbitrage opportunities in prediction markets like Polymarket, Kalshi, and Robinhood.
 - [Polytrage](http://t.me/polytrage?utm_source=polymark.et) — Real-time Polymarket arbitrage alert service operating via Telegram channel, delivering automated arbitrage opportunity signals every 15 minutes with detailed bid-ask spreads, guaranteed profit calculations, and direct trading links for crypto markets.​
