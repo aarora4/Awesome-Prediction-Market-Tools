@@ -114,7 +114,6 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [Polytrackerbot](https://x.com/polytrackerbot?utm_source=polymark.et) — Automated Twitter bot tracking high-conviction Polymarket whale and most profitable wallet activities, with focused filtering excluding sports betting and emphasizing buy-side positions, developed by @alfiethecrypto for insider trading signal detection.
 - [PolyCopy](https://polycopy.app) — Real-time Polymarket trader tracking bot for Telegram that monitors trading activity, portfolios, and performance insights without requiring wallet connections or private keys.
 - [YN Signals](https://t.me/YNSignals?utm_source=polymark.et) — 24/7 prediction market alpha signal aggregator that monitors Polymarket, Kalshi, and Limitless Markets to provide timely alerts on new market creation, odds anomalies, large transactions, and insider wallet activities via Telegram.
-- [PrognosX](https://prognosx.com/en/) — Polymarket whale tracker for sports: big pre-match bets with the wallet's record, Telegram alerts, and a public record of every signal and of the PrognosX robot's real-money bets, losses included.
 
 ## 📊 Analytics Tools
 
@@ -129,6 +128,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [PredictFolio](https://predictfolio.com?utm_source=polymark.et) — Free Polymarket trader analytics platform enabling users to analyze, compare, and track trading performance and statistics.
 - [PolymarketDash](https://www.polymarketdash.com/?utm_source=polymark.et) — Professional trader analytics and real-time monitoring tool for Polymarket, specializing in smart money tracking and in-depth data analysis.
 - [Pricediction](https://web3-pricediction.vercel.app/?utm_source=polymark.et) — AI-powered prediction market toolkit for deep research, automatic analysis, and direct trading on Kalshi and Polymarket.
+- [PrognosX](https://prognosx.com/en?src=github) — Free sports analytics on Polymarket markets: form, H2H and big wallets.
 - [Polysimplr](https://www.polysimplr.com/?utm_source=polymark.et) — A user-friendly Polymarket interface with AI-powered chat and analysis—making prediction markets more accessible for all.
 - [Prediedge](https://prediedge.com) — Real-time analytics and whale tracking platform for Polymarket and Kalshi, spotlighting large trades, insider activity, and market signals.
 - [Wethr](https://wethr.net/?utm_source=polymark.et) — Advanced real-time weather analytics platform optimized for Polymarket and Kalshi climate and temperature traders.
