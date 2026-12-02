@@ -128,7 +128,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [PredictFolio](https://predictfolio.com?utm_source=polymark.et) — Free Polymarket trader analytics platform enabling users to analyze, compare, and track trading performance and statistics.
 - [PolymarketDash](https://www.polymarketdash.com/?utm_source=polymark.et) — Professional trader analytics and real-time monitoring tool for Polymarket, specializing in smart money tracking and in-depth data analysis.
 - [Pricediction](https://web3-pricediction.vercel.app/?utm_source=polymark.et) — AI-powered prediction market toolkit for deep research, automatic analysis, and direct trading on Kalshi and Polymarket.
-- [PrognosX](https://prognosx.com/en?src=github) — Free sports analytics on Polymarket markets: form, H2H and big wallets.
+- [PrognosX](https://prognosx.com/en/) — Free sports analytics on Polymarket markets: form, H2H and big wallets.
 - [Polysimplr](https://www.polysimplr.com/?utm_source=polymark.et) — A user-friendly Polymarket interface with AI-powered chat and analysis—making prediction markets more accessible for all.
 - [Prediedge](https://prediedge.com) — Real-time analytics and whale tracking platform for Polymarket and Kalshi, spotlighting large trades, insider activity, and market signals.
 - [Wethr](https://wethr.net/?utm_source=polymark.et) — Advanced real-time weather analytics platform optimized for Polymarket and Kalshi climate and temperature traders.
