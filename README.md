@@ -196,6 +196,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [PolyNoob](https://polynoob.com/?utm_source=polymark.et) — Beginner-friendly encyclopedia and guide for navigating Polymarket prediction markets with strategies, trader insights, and educational content.
 - [The Oracle by Polymarket](https://news.polymarket.com/?utm_source=polymark.et) — Newsletter and podcast offering news, insights, and analysis from the world’s largest prediction market.
 - [PolymarketGuide](https://polymarketguide.gitbook.io/?utm_source=polymark.et) — Independent knowledge base explaining Polymarket resolution, precedents, and case studies for traders and oracle participants.
+- [Delta Arc Markets](https://prediction-markets.thedeltaarc.com/) — Free calculators for combo fair prices, fees, hedge sizes and implied probability, plus worked-example explainers on how event contract prices, fees and taxes work; no signup, no picks.
 
 ## 🔹 Extensions
 
