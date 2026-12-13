@@ -153,6 +153,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 ## 🔹 Arbitrage tools
 
 - [ArbBets](https://getarbitragebets.com/?utm_source=polymark.et) — AI-driven platform identifying arbitrage and positive expected value (EV) opportunities across Polymarket, Kalshi, and sportsbooks.
+- [AxiomDesk](https://github.com/420358249q-hub/axiomdesk-mcp) — Cross-market arbitrage engine and Hosted Streamable HTTP MCP server bridging Deribit 2D options implied volatility (digitals, Breeden-Litzenberger, one-touch barriers), futures basis carry, Polymarket CLOB, and Kalshi with 2026 fee-adjusted net edge sizing.
 - [Eventarb](https://www.eventarb.com/?utm_source=polymark.et) — A free tool for calculating and alerting cross-platform arbitrage opportunities in prediction markets like Polymarket, Kalshi, and Robinhood.
 - [Polytrage](http://t.me/polytrage?utm_source=polymark.et) — Real-time Polymarket arbitrage alert service operating via Telegram channel, delivering automated arbitrage opportunity signals every 15 minutes with detailed bid-ask spreads, guaranteed profit calculations, and direct trading links for crypto markets.​
 - [PolyScalping](https://polyscalping.org/?utm_source=polymark.et) — Real-time analytical platform for detecting arbitrage and scalping opportunities across all Polymarket markets, featuring automated market scanning every 60 seconds, Telegram alerts, ROI calculations, and advanced filtering by spread, volume, liquidity, and market categories for maximizing trading profits.
