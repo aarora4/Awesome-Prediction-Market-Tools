@@ -45,6 +45,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 ## 🧠 AI Agents
 
 - [Alphascope](https://www.alphascope.app/?utm_source=polymark.et) — AI-driven market intelligence engine for prediction markets, delivering real-time signals, research, and probability shifts.
+- [ODDS/MATE](https://www.oddsmate.ai/?utm_source=polymark.et) — All-in-one AI sports trading agent you text in iMessage: researches games, finds markets, explains prices, gives picks with reasoning, sends whale, volume and price-move alerts, and places trades by text.
 - [Octagon AI](https://octagonai.co/?utm_source=polymark.et) — Intelligence layer for prediction markets, Understand what's moving the market. Delivering deep research reports with model forecasts and fully cited sources.
 - [Polyfactual](https://www.polyfactual.com/?utm_source=polymark.et) — AI-powered platform blending prediction markets and social narratives to track and trade on event truthfulness.
 - [Polytrader](https://www.polytrader.ai/?utm_source=polymark.et) — AI-Powered Prediction Market Trading – Polytrader enhances Polymarket trading by integrating - AI-driven analysis, automated trading strategies, and social sentiment tracking.
@@ -104,6 +105,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 ## 🔔 Alerts
 
 - [Nevua Markets](https://nevua.markets/?utm_source=polymark.et) — Live Polymarket watchlists with real-time alerts—get instant updates on Telegram, Discord, webhooks, or your browser.
+- [ODDS/MATE](https://www.oddsmate.ai/?utm_source=polymark.et) — Whale, volume and price-move alerts for sports markets, delivered in iMessage, with trading from the same thread.
 - [PolyAlertHub](https://polyalerthub.com/?utm_source=polymark.et) — Get real-time alerts on profitable traders, whales, and market trends. Never miss an update—get alerts straight to your email or Telegram.
 - [Stand](https://www.stand.trade/?utm_source=polymark.et) — Track and copy trade Polymarket whales. Receive lightning fast alerts when prediction market traders make high-conviction moves.
 - [alerts chat](https://alerts.chat/?utm_source=polymark.et) — Telegram-native app providing customizable real-time alerts on price actions for Polymarket and Kalshi markets.
