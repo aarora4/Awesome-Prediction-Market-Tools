@@ -90,6 +90,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [PMXT](https://github.com/qoery-com/pmxt) - An open-source API for accessing prediction market data across multiple exchanges.
 - [Predictefy](https://docs.predictefy.com/api/) — Unified prediction market API normalizing 15+ venues including Kalshi, Polymarket, Smarkets and Limitless behind one schema and one bearer token, with REST, WebSocket streaming, and TypeScript, Python and MCP clients in beta.
 - [pykalshi](https://github.com/ArshKA/kalshi-client) — Feature-rich Python client for Kalshi prediction markets with WebSocket streaming, automatic retries, rate limiting, pandas integration, Jupyter rendering, and local orderbook management.
+- [Rivo](https://rivo.markets/docs) - Prediction market data platform: every trade on Kalshi, Polymarket, Polymarket US, Gemini and Hyperliquid with each trader's settled record, served by REST API, SSE streams, webhooks and a remote MCP server.
 
 ## 🔹 Aggregator
 
@@ -266,6 +267,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [Rainmaker](https://rainmaker.fun/?utm_source=polymark.et) — AI agent-powered terminal unifying arbitrage, copy-trading, and analytics for Polymarket and Kalshi—featuring the Cloud9 Agentic Terminal.
 - [PolyBot](https://polybot.trading/?utm_source=polymark.et) — Fast, self-custodial Telegram trading bot for Polymarket featuring Gnosis Safe integration, gas-sponsored transactions, and seamless paste-to-trade functionality directly within chat.
 - [Polyburg](https://polyburg.com/?utm_source=polymark.et) — Real-time intelligence terminal for tracking Polymarket's most profitable traders through smart wallet monitoring, AI-powered insights, and instant Telegram alerts.
+- [Rivo](https://rivo.markets/prediction-market-trading-bot) - Bot execution platform: copy-trading, market and data bots built on Rivo's trade data, backtested, then run on paper or live through your own Kalshi, Polymarket, Gemini or Hyperliquid account with per-trade and daily limits.
 - [Rocket](https://userocket.app/?utm_source=polymark.et) — cutting-edge prediction market aggregator designed to give you the edge in forecasting and market analysis.
 - [Datalayer](https://datalayer.xyz/?utm_source=polymark.et) — AI companion platform for onchain trading across memes, perps, yield farming, and prediction markets. Powered by Hyperliquid, Polymarket, Solana, BSC and Base.
 - [Predicton](https://predicton-guide.gitbook.io?utm_source=polymark.et) — Trade politics, news, and sports directly in Telegram, TON-native prediction market powered by Polymarket.
