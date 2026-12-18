@@ -256,6 +256,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 
 ## 🤖 Trading Bots
 
+- [Tickwise](https://tickwise.agiphi.com/) — Rule-based automation for Kalshi with free paper simulation on live order books, post-only maker orders, daily loss limits, and official Kalshi OAuth 2.0 ([open-source self-host](https://github.com/Agiphi-Inc/tickwise)).
 - [Polycule](https://www.polycule.trade/?utm_source=polymark.et) — Telegram bot for seamless Polymarket trading, enabling mobile, social, and group trades from anywhere in the world.
 - [Polymtrade](https://polym.trade/?utm_source=polymark.et) — The first mobile trading terminal for Polymarket with AI-powered insights.
 - [okbet](https://tryokbet.com/?utm_source=polymark.et) — Telegram-based terminal for trading on Polymarket & Kalshi—trade, bet, and copy top performers with your friends, all from chat.
