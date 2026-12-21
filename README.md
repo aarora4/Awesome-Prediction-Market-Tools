@@ -114,6 +114,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [Polytrackerbot](https://x.com/polytrackerbot?utm_source=polymark.et) — Automated Twitter bot tracking high-conviction Polymarket whale and most profitable wallet activities, with focused filtering excluding sports betting and emphasizing buy-side positions, developed by @alfiethecrypto for insider trading signal detection.
 - [PolyCopy](https://polycopy.app) — Real-time Polymarket trader tracking bot for Telegram that monitors trading activity, portfolios, and performance insights without requiring wallet connections or private keys.
 - [YN Signals](https://t.me/YNSignals?utm_source=polymark.et) — 24/7 prediction market alpha signal aggregator that monitors Polymarket, Kalshi, and Limitless Markets to provide timely alerts on new market creation, odds anomalies, large transactions, and insider wallet activities via Telegram.
+- [PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev) — Polygon on-chain monitor for Polymarket UMA `ManagedOptimisticOracleV2` proposals, disputes, and settlements plus `$5k+` `ExchangeV3`/`NegRisk_v2` whale fills, with UTF-8 rule decoding, AI summaries, a free 15-min delayed web dashboard and public RSS feed, and an MIT n8n starter kit ([GitHub](https://github.com/jimmyhype/polyoracle-watch-alerts)).
 
 ## 📊 Analytics Tools
 
