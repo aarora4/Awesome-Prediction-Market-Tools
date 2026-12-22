@@ -217,6 +217,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 ## 📰 News
 
 - [PROPHET](https://www.prophetnotes.com/?utm_source=polymark.et) — Expert-backed prediction newsletter delivering data-driven insights on politics, finance, and geopolitics.
+- [Monitor Mamdani](https://monitormamdani.com/?utm_source=polymark.et) — Nonpartisan tracker of NYC Mayor Zohran Mamdani's campaign promises, pairing daily source-cited promise ratings with live Kalshi and Polymarket odds on each promise.
 - [DeepNewz](https://deepnewz.com/?utm_source=polymark.et) — AI-powered news app serving personalized, unbiased stories with real-time prediction market odds for every news.
 - [Prediction News](https://predictionnews.com/?utm_source=polymark.et) — Comprehensive news, analysis, and data-driven insights covering the growing prediction market industry.
 - [Stocktwits](https://stocktwits.com?utm_source=polymark.et) — World's largest social media platform for traders and investors with 10+ million users, featuring real-time market discussions and integrated prediction market probabilities.
