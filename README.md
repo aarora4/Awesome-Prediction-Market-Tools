@@ -221,6 +221,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [Prediction News](https://predictionnews.com/?utm_source=polymark.et) — Comprehensive news, analysis, and data-driven insights covering the growing prediction market industry.
 - [Stocktwits](https://stocktwits.com?utm_source=polymark.et) — World's largest social media platform for traders and investors with 10+ million users, featuring real-time market discussions and integrated prediction market probabilities.
 - [Boring News](https://www.notboring.co/?utm_source=polymark.et) — AI-powered daily news show that uses Polymarket prediction market odds as the foundation for unbiased, data-driven news delivery across YouTube, X, and podcast platforms.
+- [FinHot](https://finhot.wangdada8208.xyz/en/agent) — Free, anonymous, bilingual (EN/ZH) China and global financial, macro, central bank, and regulatory news intelligence with original source attribution, RSS feeds, OpenAPI 3.1.0 REST API v1, and a read-only hosted MCP server (7 tools) for research agents. Hosted backend; MIT docs and smoke tests on [GitHub](https://github.com/wangdada8208/finhot-mcp).
 
 ## 🏛️ Official
 
