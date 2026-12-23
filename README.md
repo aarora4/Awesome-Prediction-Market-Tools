@@ -181,7 +181,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [TREMOR](https://github.com/sculptdotfun/tremor) — Comprehensive data terminal for Polymarket and Kalshi prediction markets featuring SQL analytics, AI assistant, and real-time market intelligence across 140K+ active markets with sub-second query performance.
 - [Goldsky](https://goldsky.com/?utm_source=polymark.et) — Blockchain data infrastructure powering Polymarket's real-time prediction market data processing and onchain-offchain integration.
 - [Probalytics](https://probalytics.io) — Prediction market data infrastructure for Polymarket and Kalshi. REST API with unified schema, ClickHouse SQL access, and 200–500M orderbook updates/day at 1ms resolution — 100x more granular than alternatives. Parquet/S3 bulk exports.
-- [DepthFeed](https://depthfeed.com) — Recorded and live order-book depth for Polymarket and Kalshi over REST, WebSocket and MCP, with book history from January 2026 and missing days listed publicly. Free tier covers the last 7 days.
+- [DepthFeed](https://depthfeed.com) — Recorded and live order-book depth for Polymarket and Kalshi over REST, WebSocket and MCP, with crypto-market book history from January 2026 (sports starts later) and missing days listed publicly. Free tier covers the last 7 days.
 
 ## 💸 DeFi
 
