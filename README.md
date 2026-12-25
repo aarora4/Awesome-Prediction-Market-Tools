@@ -196,7 +196,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [PolyNoob](https://polynoob.com/?utm_source=polymark.et) — Beginner-friendly encyclopedia and guide for navigating Polymarket prediction markets with strategies, trader insights, and educational content.
 - [The Oracle by Polymarket](https://news.polymarket.com/?utm_source=polymark.et) — Newsletter and podcast offering news, insights, and analysis from the world’s largest prediction market.
 - [PolymarketGuide](https://polymarketguide.gitbook.io/?utm_source=polymark.et) — Independent knowledge base explaining Polymarket resolution, precedents, and case studies for traders and oracle participants.
-- [TerryCalls](https://terrycalls.com) — Independent research desk (not affiliated with Polymarket or Kalshi) for Polymarket US 5m/15m/1h Bitcoin Up/Down markets, with free tools (fee/break-even calculator, settlement guides) and an API & MCP server (https://terrycalls.com/api/mcp) that signs in with OAuth and offers free credits.
+- [TerryCalls](https://terrycalls.com) — Independent research desk (not affiliated with Polymarket or Kalshi) for the Up/Down markets on Polymarket US (Bitcoin and 7 more coins, gold, silver, oil and gas), with an open study of 20,830 windows, free tools (fee/break-even calculator, settlement guides) and an API & MCP server (https://terrycalls.com/api/mcp) that signs in with OAuth and offers free credits.
 
 ## 🔹 Extensions
 
