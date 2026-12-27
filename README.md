@@ -101,6 +101,8 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [OkayBet](https://www.okaybet.app/?utm_source=polymark.et) — Prediction market infrastructure platform that builds applications on top of prediction markets, featuring AI trading agents, market aggregation, and parlay betting across multiple platforms.
 - [Kairos](https://kairos.trade/?utm_source=polymark.et) — Free cross-venue prediction market trading terminal that merges Kalshi, Polymarket, and Predict.fun order books into one ladder with NBBO routing to whichever venue shows the best price, sub-second streaming data, and advanced order types (limit with time-in-force, stop loss, take profit). REST and WebSocket API with the aggregation already done. Seed led by a16z crypto; covered by Fortune, Bloomberg, and CNBC.
 
+- [ProbDeck](https://probdeck.com) — Free real-time prediction market screen for Polymarket and Kalshi with live cross-venue odds over WebSocket, after-fee +EV and arbitrage scanning, WHALE Mode for large trades, and free alerts. No sign-up.
+
 ## 🔔 Alerts
 
 - [Nevua Markets](https://nevua.markets/?utm_source=polymark.et) — Live Polymarket watchlists with real-time alerts—get instant updates on Telegram, Discord, webhooks, or your browser.
