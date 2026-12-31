@@ -200,6 +200,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 ## 🔹 Extensions
 
 - [PMs4X](https://chromewebstore.google.com/detail/prediction-markets-for-x/cpimmfoflnoomfabkemagplkjeaemndp?utm_source=item-share-x&utm_source=polymark.et) — Privacy-focused Chrome browser extension enabling seamless access to Polymarket directly from Twitter/X timelines, featuring instant prediction market discovery for tweets, real-time match detection with percentage accuracy, volume tracking, and zero data collection while requiring no signup or wallet connection.​
+- [PolyLedger Local](https://github.com/yegen0000/polyledger-local) — 100% offline browser extension (live on Microsoft Edge and Firefox Add-ons Stores) that tracks Polymarket positions, computes FIFO realized P&L and win rate, and exports 3-sheet native tax Excel (.xlsx), printable accountant PDF reports, and clean CSV strictly in browser memory with zero wallet connections or cloud uploads (includes a free client-side Polymarket EV & Kelly Criterion calculator at https://yegen0000.github.io/polymarket-ev.html).
 
 ## 🔹 Funds
 
