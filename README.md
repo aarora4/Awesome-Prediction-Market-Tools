@@ -190,6 +190,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [Gondor](https://gondor.fi/?utm_source=polymark.et) — DeFi protocol for borrowing against Polymarket positions, unlocking liquidity without closing trades.
 - [HyperOdd](https://hyperodd.com?utm_source=polymark.et) — Leveraged prediction market platform offering up to 20x leverage on politics, sports, crypto, and stocks.
 - [Robin](https://robin.markets?utm_source=polymark.et) — Yield-bearing prediction market platform enabling users to earn DeFi yields on Polymarket positions through automated capital deployment and delta-neutral strategies.
+- [Even Steven](https://evensteven.bet) — Houseless parimutuel point-spread betting on Base in USDC, with a flat 2% fee on stake, a free market feed and gasless betting for agents.
 
 ## 📚 Educational Resources
 
