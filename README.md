@@ -90,6 +90,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 - [PMXT](https://github.com/qoery-com/pmxt) - An open-source API for accessing prediction market data across multiple exchanges.
 - [Predictefy](https://docs.predictefy.com/api/) — Unified prediction market API normalizing 15+ venues including Kalshi, Polymarket, Smarkets and Limitless behind one schema and one bearer token, with REST, WebSocket streaming, and TypeScript, Python and MCP clients in beta.
 - [pykalshi](https://github.com/ArshKA/kalshi-client) — Feature-rich Python client for Kalshi prediction markets with WebSocket streaming, automatic retries, rate limiting, pandas integration, Jupyter rendering, and local orderbook management.
+- [Xanguard](https://xanguard.tech/b2b/prediction-markets/) - Sub-second Twitter/X real-time WebSocket stream, REST API, HMAC webhooks, deleted-post recovery, and image OCR for breaking prediction-market catalysts (199 ms 7-day B2B median published hourly at [speed.json](https://xanguard.tech/speed.json)).
 
 ## 🔹 Aggregator
 
